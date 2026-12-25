@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Walking Tai Po: Power Shifts and Community Change (1691–Present) | CUS 6047 Group 7</title>
+  <meta name="description" content="CUS 6047 Arts and Culture Ecosystems (Group 7) — Interactive StoryMap tracing how shifts in power reshaped community life in Tai Po Market from 1691 to the present." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- CLEAN STICKY TOPBAR (NO DOWNLOAD BUTTON) -->
+  <header class="topbar" id="top">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">TP</span>
+        <span>Tai Po · Power Shifts &amp; Community Change</span>
+      </a>
+      <nav class="top-nav" aria-label="Section links">
+        <a href="#route-map">Route Map</a>
+        <a href="#introduction">Introduction</a>
+        <a href="#stories">6 Stops</a>
+        <a href="#take-aways">Take-aways</a>
+        <a href="#references">References</a>
+      </nav>
+      <button class="pill-btn" id="toggleAllBtn" type="button">View All 6 Stops</button>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <!-- CALM EDITORIAL HERO + COVER INFO -->
+    <section class="hero">
+      <div>
+        <p class="eyebrow">CUS 6047 Arts and Culture Ecosystems · Group 7</p>
+        <h1>Walking Tai Po:<br/>Power Shifts &amp; Community Change</h1>
+        <p class="hero-lede">
+          Walk through Tai Po Market from north of the Lam Tsuen River to the old railway yard, and you can read three centuries of shifting authority directly in the street plan (1691–Present).
+        </p>
+        <div class="hero-facts">
+          <span><strong>6 Stops</strong> · 1691–1913</span>
+          <span><strong>~2.5 km</strong> · ~2 Hours</span>
+          <span><strong>Recommended:</strong> 10:00–12:00 or 14:00–16:00 (Closed Tue)</span>
+        </div>
+      </div>
+
+      <aside class="cover-card" aria-label="Course and Group 7 members">
+        <div class="cover-card-head">
+          <strong>CUS 6047 · Assignment I</strong>
+          <span>CUS6047_E_A1_Gp7</span>
+        </div>
+        <div class="members-grid">
+          <div class="member-row"><b>CHEN JIAYUAN</b><code>11785916</code></div>
+          <div class="member-row"><b>LIN ZHIYI</b><code>11756939</code></div>
+          <div class="member-row"><b>DENG RUI</b><code>11756927</code></div>
+          <div class="member-row"><b>YAN HAN</b><code>11778183</code></div>
+          <div class="member-row"><b>YANG RONGWEI</b><code>11757098</code></div>
+          <div class="member-row"><b>HUANG YIN</b><code>11778171</code></div>
+        </div>
+        <div class="cover-card-foot">
+          <span>19 Original Field Photographs</span>
+          <a href="#route-map">Explore Route Map ↓</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- FULL-WIDTH ZOOMED-IN INTERACTIVE ROUTE MAP -->
+    <section class="section-block" id="route-map" style="padding-top: 38px;">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Zoomed-In Route Illustration</p>
+          <h2>Tai Po Market Walking Trail</h2>
+        </div>
+        <p>Click any stop pin (01–06) on the map to jump directly to its field narrative and photographs.</p>
+      </div>
+
+      <div class="map-card">
+        <div class="map-top-bar">
+          <div class="map-top-title">
+            <span>Chronological Trail · 1691–1913 · ~2.5 km · ~2 Hours</span>
+            <strong>Tai Po Old Market → Tai Wo Market → Wan Tau Kok Hill → Old Railway Station</strong>
+          </div>
+          <button class="map-zoom-btn" id="openMapModal" type="button">Expand Map ⤢</button>
+        </div>
+
+        <div class="map-svg-wrap" id="mapWrap">
+          <svg id="routeMapSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 570" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Zoomed-in interactive route illustration of Tai Po Market">
+            <defs>
+              <marker id="arrBrick" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a84e38"/>
+              </marker>
+              <linearGradient id="riverTone" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#c6d6d2"/>
+                <stop offset="50%" stop-color="#dbe6e3"/>
+                <stop offset="100%" stop-color="#c6d6d2"/>
+              </linearGradient>
+              <pattern id="paperGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+                <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e4dacb" stroke-width="0.7"/>
+              </pattern>
+            </defs>
+
+            <rect width="920" height="570" fill="#f5f1e9"/>
+            <rect width="920" height="500" fill="url(#paperGrid)" opacity="0.75"/>
+
+            <!-- Subtle District Spheres -->
+            <rect x="190" y="18" width="510" height="84" rx="14" fill="#bd9251" opacity="0.11" stroke="#bd9251" stroke-dasharray="4 4"/>
+            <rect x="242" y="206" width="376" height="106" rx="14" fill="#597067" opacity="0.10" stroke="#597067" stroke-dasharray="4 4"/>
+
+            <!-- Wan Tau Kok Hill Contours -->
+            <ellipse cx="745" cy="364" rx="124" ry="82" fill="#e1e7df" stroke="#c3cfc1"/>
+            <ellipse cx="745" cy="364" rx="88" ry="58" fill="#d5dfd3" stroke="#b0c1ae"/>
+            <ellipse cx="745" cy="364" rx="54" ry="35" fill="#c7d5c5" stroke="#99af97"/>
+
+            <!-- Secondary Streets -->
+            <g stroke="#e5dccd" stroke-width="5" stroke-linecap="round" fill="none">
+              <path d="M 0 68 L 920 62"/>
+              <path d="M 0 198 L 920 190"/>
+              <path d="M 335 258 L 545 258"/>
+              <path d="M 0 336 L 620 336"/>
+              <path d="M 405 0 L 405 336"/>
+              <path d="M 625 190 Q 710 245 745 364"/>
+            </g>
+            <g stroke="#fffdf9" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.85">
+              <path d="M 0 68 L 920 62"/>
+              <path d="M 0 198 L 920 190"/>
+              <path d="M 335 258 L 545 258"/>
+              <path d="M 405 0 L 405 336"/>
+            </g>
+
+            <!-- Zone & Road Labels -->
+            <text x="206" y="36" fill="#8f432f" font-size="10.5" font-weight="700" letter-spacing="0.8">TAI PO OLD MARKET · TAI PO TAU TANG CLAN</text>
+            <text x="430" y="302" text-anchor="middle" fill="#445850" font-size="10.5" font-weight="700" letter-spacing="0.8">TAI WO MARKET · TSAT YEUK ALLIANCE (1892)</text>
+            <text x="716" y="306" text-anchor="middle" fill="#445850" font-size="10.5" font-weight="700" letter-spacing="0.7">FLAGSTAFF HILL (WAN TAU KOK)</text>
+            <text x="716" y="319" text-anchor="middle" fill="#597067" font-size="9">(1899 Colonial Vantage Point)</text>
+            <text x="802" y="56" fill="#747a72" font-size="9.5">Ting Kok Road</text>
+            <text x="435" y="280" text-anchor="middle" fill="#597067" font-size="9.5" font-weight="700">Fu Shin Street</text>
+
+            <!-- Lam Tsuen River -->
+            <path d="M 0 138 Q 230 156, 440 148 T 920 134 L 920 176 Q 700 190, 440 190 T 0 180 Z" fill="url(#riverTone)" stroke="#a3bab4" stroke-width="1.4"/>
+            <text x="690" y="167" text-anchor="middle" fill="#465e59" font-size="11" font-weight="700" letter-spacing="2.4">LAM TSUEN RIVER</text>
+
+            <!-- Kwong Fuk Bridge Span -->
+            <rect x="395" y="136" width="20" height="58" rx="3" fill="#fffdf9" stroke="#597067" stroke-width="1.6"/>
+
+            <!-- East Rail Line -->
+            <path d="M 80 486 L 90 344 L 102 160 L 112 10" fill="none" stroke="#597067" stroke-width="4"/>
+            <path d="M 80 486 L 90 344 L 102 160 L 112 10" fill="none" stroke="#fffdf9" stroke-width="2" stroke-dasharray="6 6"/>
+            <text transform="translate(65, 290) rotate(-86)" text-anchor="middle" fill="#597067" font-size="10" font-weight="700" letter-spacing="1">EAST RAIL LINE (1910/1913 KCR)</text>
+
+            <!-- Walking Route Path (Terracotta Dashed Line) -->
+            <path d="M 422 74 C 466 106, 478 144, 466 190 C 458 220, 400 234, 362 250" fill="none" stroke="#a84e38" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrBrick)"/>
+            <path d="M 362 258 L 516 258" fill="none" stroke="#a84e38" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrBrick)"/>
+            <path d="M 524 246 C 488 218, 446 196, 419 178" fill="none" stroke="#a84e38" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrBrick)"/>
+            <path d="M 419 169 C 515 186, 728 188, 812 232 C 846 252, 838 322, 764 360" fill="none" stroke="#a84e38" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrBrick)"/>
+            <path d="M 726 364 C 630 344, 445 332, 310 342 C 245 348, 206 362, 182 374" fill="none" stroke="#a84e38" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrBrick)"/>
+
+            <!-- Clickable Stop Cards -->
+            <g class="map-trigger" data-stop="0">
+              <line x1="426" y1="66" x2="458" y2="66" stroke="#a84e38" stroke-width="1.5"/>
+              <rect x="458" y="42" width="224" height="48" rx="10" fill="#fffdf9" stroke="#d6cab9" stroke-width="1.5"/>
+              <text x="470" y="62" fill="#1d2827" font-size="12" font-weight="700" font-family="Georgia,serif">01 · Tin Hau Temple (1691)</text>
+              <text x="470" y="79" fill="#a84e38" font-size="10" font-weight="700">15 mins (0:00–0:15) · Start</text>
+            </g>
+
+            <g class="map-trigger" data-stop="3">
+              <line x1="354" y1="130" x2="392" y2="158" stroke="#597067" stroke-width="1.5"/>
+              <rect x="128" y="84" width="232" height="48" rx="10" fill="#fffdf9" stroke="#d6cab9" stroke-width="1.5"/>
+              <text x="140" y="104" fill="#1d2827" font-size="12" font-weight="700" font-family="Georgia,serif">04 · Kwong Fuk Bridge (1896)</text>
+              <text x="140" y="121" fill="#597067" font-size="10" font-weight="700">15 mins (0:50–1:05) · River Link</text>
+            </g>
+
+            <g class="map-trigger" data-stop="1">
+              <line x1="322" y1="258" x2="332" y2="258" stroke="#597067" stroke-width="1.5"/>
+              <rect x="126" y="234" width="198" height="48" rx="10" fill="#fffdf9" stroke="#d6cab9" stroke-width="1.5"/>
+              <text x="138" y="254" fill="#1d2827" font-size="12" font-weight="700" font-family="Georgia,serif">02 · Fu Shin Street (1892)</text>
+              <text x="138" y="271" fill="#597067" font-size="10" font-weight="700">20 mins (0:15–0:35) · Market</text>
+            </g>
+
+            <g class="map-trigger" data-stop="2">
+              <line x1="549" y1="258" x2="564" y2="258" stroke="#597067" stroke-width="1.5"/>
+              <rect x="564" y="234" width="230" height="48" rx="10" fill="#fffdf9" stroke="#d6cab9" stroke-width="1.5"/>
+              <text x="576" y="254" fill="#1d2827" font-size="12" font-weight="700" font-family="Georgia,serif">03 · Man Mo Temple (1891–92)</text>
+              <text x="576" y="271" fill="#597067" font-size="10" font-weight="700">15 mins (0:35–0:50) · Council</text>
+            </g>
+
+            <g class="map-trigger" data-stop="4">
+              <line x1="745" y1="382" x2="745" y2="408" stroke="#1d2827" stroke-width="1.5"/>
+              <rect x="556" y="408" width="302" height="50" rx="10" fill="#fffdf9" stroke="#d6cab9" stroke-width="1.5"/>
+              <text x="568" y="428" fill="#1d2827" font-size="12" font-weight="700" font-family="Georgia,serif">05 · Old Police Station / Green Hub</text>
+              <text x="568" y="446" fill="#8c662d" font-size="10" font-weight="700">30 mins (1:05–1:35) · Closed Tue</text>
+            </g>
+
+            <g class="map-trigger" data-stop="5">
+              <line x1="178" y1="388" x2="196" y2="408" stroke="#1d2827" stroke-width="1.5"/>
+              <rect x="174" y="408" width="286" height="50" rx="10" fill="#fffdf9" stroke="#d6cab9" stroke-width="1.5"/>
+              <text x="186" y="428" fill="#1d2827" font-size="12" font-weight="700" font-family="Georgia,serif">06 · HK Railway Museum (1913)</text>
+              <text x="186" y="446" fill="#8c662d" font-size="10" font-weight="700">25 mins (1:35–2:00) · Finish · Closed Tue</text>
+            </g>
+
+            <!-- Active Antique Gold Pulse Ring -->
+            <circle id="pulseRing" class="pulse-ring" cx="412" cy="66" r="16" fill="none" stroke="#bd9251" stroke-width="3"/>
+
+            <!-- Numbered Pins -->
+            <g class="map-trigger map-pin" data-stop="0" transform="translate(412, 66)"><circle r="15" fill="#bd9251" stroke="#fffdf9" stroke-width="2.5"/><text y="4.5" text-anchor="middle" fill="#fffdf9" font-size="11.5" font-weight="700">01</text></g>
+            <g class="map-trigger map-pin" data-stop="1" transform="translate(346, 258)"><circle r="15" fill="#a84e38" stroke="#fffdf9" stroke-width="2.5"/><text y="4.5" text-anchor="middle" fill="#fffdf9" font-size="11.5" font-weight="700">02</text></g>
+            <g class="map-trigger map-pin" data-stop="2" transform="translate(535, 258)"><circle r="15" fill="#a84e38" stroke="#fffdf9" stroke-width="2.5"/><text y="4.5" text-anchor="middle" fill="#fffdf9" font-size="11.5" font-weight="700">03</text></g>
+            <g class="map-trigger map-pin" data-stop="3" transform="translate(405, 165)"><circle r="15" fill="#a84e38" stroke="#fffdf9" stroke-width="2.5"/><text y="4.5" text-anchor="middle" fill="#fffdf9" font-size="11.5" font-weight="700">04</text></g>
+            <g class="map-trigger map-pin" data-stop="4" transform="translate(745, 368)"><circle r="15" fill="#a84e38" stroke="#fffdf9" stroke-width="2.5"/><text y="4.5" text-anchor="middle" fill="#fffdf9" font-size="11.5" font-weight="700">05</text></g>
+            <g class="map-trigger map-pin" data-stop="5" transform="translate(166, 382)"><circle r="15" fill="#a84e38" stroke="#fffdf9" stroke-width="2.5"/><text y="4.5" text-anchor="middle" fill="#fffdf9" font-size="11.5" font-weight="700">06</text></g>
+
+            <!-- North Arrow & Legend Footer -->
+            <rect x="0" y="494" width="920" height="76" fill="#fffdf9"/>
+            <line x1="0" y1="494" x2="920" y2="494" stroke="#d6cab9" stroke-width="1"/>
+            <circle cx="34" cy="532" r="6" fill="#a84e38"/>
+            <text x="48" y="536" fill="#1d2827" font-size="11" font-weight="600">Route Stops (01–06)</text>
+            <circle cx="204" cy="532" r="6" fill="#bd9251"/>
+            <text x="218" y="536" fill="#1d2827" font-size="11" font-weight="600">Selected Stop</text>
+            <line x1="340" y1="532" x2="378" y2="532" stroke="#a84e38" stroke-width="3" stroke-dasharray="6 4"/>
+            <text x="388" y="536" fill="#1d2827" font-size="11" font-weight="600">Walking Trail (01→06 · ~2.5 km · ~2 Hours)</text>
+
+            <!-- Scale & North -->
+            <g transform="translate(740, 520)">
+              <rect x="0" y="8" width="35" height="4" fill="#1d2827"/>
+              <rect x="35" y="8" width="35" height="4" fill="#fffdf9" stroke="#1d2827" stroke-width="1"/>
+              <text x="0" y="24" text-anchor="middle" fill="#747a72" font-size="9">0</text>
+              <text x="35" y="24" text-anchor="middle" fill="#747a72" font-size="9">150m</text>
+              <text x="70" y="24" text-anchor="middle" fill="#747a72" font-size="9">300m</text>
+            </g>
+            <g transform="translate(872, 532)">
+              <circle r="15" fill="#f5f1e9" stroke="#d6cab9"/>
+              <polygon points="0,-9 4,3 0,0 -4,3" fill="#a84e38"/>
+              <text y="11" text-anchor="middle" fill="#1d2827" font-size="8" font-weight="700">N</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="map-foot-bar">
+          <span>Click any stop pin (01–06) on the map to read its story</span>
+          <span>Selected: <strong id="mapSelectedText">01 · Tin Hau Temple (1691)</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION SECTION -->
+    <section class="section-block" id="introduction">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Before Heading Off</p>
+          <h2>Introduction</h2>
+        </div>
+        <p>How this route traces Tai Po's shifting governance and residents' agency across six historic sites, and what to expect along the walk.</p>
+      </div>
+
+      <div class="intro-layout">
+        <div class="prose-col">
+          <p>
+            Most visitors come to Tai Po for wet-market produce, temple incense, or a stroll along the Lam Tsuen River. Yet the layout of Tai Po Market is the product of repeated contests over who held authority and how ordinary residents responded. Over three centuries, local order shifted from single-clan control to a cross-village alliance, then to British colonial administration, and finally into modern urban planning and heritage management. None of these shifts eliminated community friction; each changed who set the rules and how residents bargained for room to live and trade. Organized along Tai Po's historical development and a continuous two-hour walk, this six-stop route traces how changing governance reshaped everyday community life across both banks of the river.
+          </p>
+          <p>
+            We begin north of the river at <strong>Tin Hau Temple (1691)</strong> on Ting Kok Road, the sole historic building left from the Tang Clan's old market town, where lineage dominance operated through both land rights and folk ritual.<sup>1</sup> Crossing south into nineteenth-century Tai Wo Market, the next three stops trace how local residents built alternatives to clan monopoly: on <strong>Fu Shin Street (1892)</strong>, shopkeepers, street vendors, and authorities negotiated shared trading space through friction and compromise;<sup>2</sup> steps inside the lane, <strong>Man Mo Temple (1891–1892)</strong> served as the <em>Tsat Yeuk</em> alliance's assembly and mediation hall;<sup>3</sup> and back at the river, <strong>Kwong Fuk Bridge (1896)</strong> shows how crowdfunded collective action redirected regional trade away from the north bank. The final two stops follow colonial rule and modernization: climbing Wan Tau Kok Hill brings us to the <strong>Old Tai Po Police Station (1899)</strong>, once the New Territories' first colonial police headquarters and now revitalized as the <strong>Green Hub</strong>,<sup>4</sup> before finishing at the <strong>Hong Kong Railway Museum (1913)</strong> inside the Chinese-roofed Old Tai Po Market Railway Station.<sup>5</sup>
+          </p>
+          <p>
+            Plan roughly two hours to cover 2.5 kilometers mostly on level riverside paths and narrow market lanes, plus one short uphill climb to Wan Tau Kok. Bring comfortable walking shoes, water, and a charged phone to read the online StoryMap and field photos at each stop. As you walk, pay attention to three concrete details: who holds the high ground, how far shop displays push into the street, and whose names appear on stone tablets inside temples and beside the bridge. Those physical markers show how power operated on the ground.
+          </p>
+          <div class="contributors-line">
+            <strong>Contributors:</strong> Chen Jiayuan, Lin Zhiyi, Deng Rui, Yan Han, Yang Rongwei, and Huang Yin.
+          </div>
+        </div>
+
+        <aside class="briefing-sidebar">
+          <h3>Practical Walk Briefing</h3>
+          <div class="briefing-list">
+            <div class="briefing-row">
+              <small>Duration &amp; Best Window</small>
+              <p><strong>~2 Hours (~2.5 km)</strong>, including walking and discussion pauses. Recommended start: <strong>10:00–12:00</strong> or <strong>14:00–16:00</strong> (Wed–Mon). Avoid Tuesdays, when Green Hub (10:00–17:00) and Railway Museum (10:00–18:00) are closed.</p>
+            </div>
+            <div class="briefing-row">
+              <small>Start &amp; Finish</small>
+              <p><strong>Start:</strong> Tin Hau Temple, Ting Kok Road.<br/><strong>Finish:</strong> Hong Kong Railway Museum, 13 Shung Tak Street (~10 mins walk to Tai Po Market MTR).</p>
+            </div>
+            <div class="briefing-row">
+              <small>Terrain &amp; Etiquette</small>
+              <p>Level riverside paths and narrow market lanes, with one short ~5-minute climb to Wan Tau Kok Hill. Wear walking shoes, keep voices low inside temples, and give shoppers right of way on Fu Shin Street.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SIX-STOP INTERACTIVE JOURNEY -->
+    <section class="section-block" id="stories">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Six-Stop Walking Trail · 1691–1913</p>
+          <h2>Six Stops &amp; Field Photographs</h2>
+        </div>
+        <p>Select any stop on the left or click its pin on the map above. Click any photograph to enlarge.</p>
+      </div>
+
+      <div class="journey">
+        <nav class="point-nav" id="pointNav" aria-label="Tour stops navigation"></nav>
+        <div class="detail" id="detail"></div>
+      </div>
+    </section>
+
+    <!-- TAKE-AWAYS SECTION -->
+    <section class="section-block" id="take-aways">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">After Dismissal</p>
+          <h2>Take-aways</h2>
+        </div>
+        <p>Stepping back at the end of the route, and practical ways to stay engaged after dismissal.</p>
+      </div>
+
+      <div class="takeaways-prose">
+        <p>
+          Looking back from the open-air platform of the Hong Kong Railway Museum across less than three kilometers of town, one pattern stands out across all six stops: in Tai Po, power never remained abstract. It was built into who could legally open a shop, who kept the public weighing scale, who funded a river crossing, who occupied the hilltop overlooking the valley, and who decides how historic buildings are used today.
+        </p>
+        <p>
+          Reviewing the route as a whole, none of these transitions was a clean break from hierarchy to equality. When non-Tang villages challenged lineage overlordship and rent obligations (Puk, 2000) and built Tai Wo Market across the river (Siu, 2007), they broke one monopoly while elevating new gentry brokers of their own. When modern infrastructure arrived, first a crowdfunded stone bridge and then a colonial railway, it widened trade for rural producers while pulling vitality away from Tai Po Old Market until redevelopment cleared its north-bank lanes. Today, preservation exposes a sharp tension of its own. Statutory monuments such as the Green Hub and the Railway Museum protect historic architecture through state institutions and invite public reflection on colonial and industrial pasts (Chan &amp; Lee, 2017), yet they no longer perform their original civic or transport roles. By contrast, Fu Shin Street remains a working market only through fragile, informal compromises (such as the three-foot storefront boundary) hammered out among shopkeepers, vendors, and regulators (Day, 2006), an arrangement constantly vulnerable to rising rents, stricter enforcement, or redevelopment.
+        </p>
+        <p style="margin-bottom:0;">After the tour dismisses, three practical habits can carry this observation beyond Tai Po:</p>
+      </div>
+
+      <div class="actions-grid">
+        <div class="action-box">
+          <h4>Support the Working Market Before Heading Home</h4>
+          <p>Walk five minutes back to Fu Shin Street on your way to Tai Po Market MTR and buy produce, dried goods, or tea from independent family shops. Everyday customers are what keep small family shops viable against rising rents.</p>
+        </div>
+        <div class="action-box">
+          <h4>Look Closely at Revitalized Heritage Sites</h4>
+          <p>If you join a Green Hub workshop or visit another revitalized historic building (Green Hub et al., 2016), look beyond the calm leisure setting. Notice which histories the exhibits highlight, which conflicts are softened, and whether nearby residents actually use the space.</p>
+        </div>
+        <div class="action-box">
+          <h4>Ask Three Questions in Your Own Neighborhood</h4>
+          <p>The next time you pass a redevelopment hoarding, a market renovation, or a street-obstruction crackdown elsewhere in Hong Kong, pause to ask who paid for the change, whose routine it makes easier, and where the people who once lived or earned a living there have gone.</p>
+        </div>
+      </div>
+
+      <div class="contributors-line">
+        <strong>Contributors:</strong> Chen Jiayuan, Lin Zhiyi, Deng Rui, Yan Han, Yang Rongwei, and Huang Yin.
+      </div>
+    </section>
+
+    <!-- FOOTNOTES & REFERENCES -->
+    <section class="section-block" id="references">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Archival Sources</p>
+          <h2>Footnotes &amp; References</h2>
+        </div>
+        <p>Verified historical notes and APA 7th references informing this walking tour.</p>
+      </div>
+
+      <div class="academic-grid">
+        <div class="ref-card">
+          <h3>Footnotes</h3>
+          <div class="ref-item"><sup>1</sup> Tin Hau Temple in Tai Po Old Market was built in 1691 (30th year of the Kangxi reign) by the Tai Po Tau branch of the Tang Clan (大埔頭鄧氏) and is classified as a Grade 3 historic building by the Antiquities Advisory Board. The Tang Clan had founded <em>Tai Po Tau Hui</em> nearby in 1672 and secured the 1892 San On County Magistrate proclamation (<em>Tai Po Shiyu</em>, 大埔示諭) inscribed inside the temple. Puk (2000) examines related Tang ritual precedence and rent resistance involving the Lung Yeuk Tau Tang Clan and Lam Tsuen during the 1999 <em>Tai Ping Ching Chiu</em> (太平清醮).</div>
+          <div class="ref-item"><sup>2</sup> The <em>Tsat Yeuk</em> (七約, Seven Alliances) united roughly 64 non-Tang villages across seven sectors: Tai Hang Yeuk (泰亨約), Lam Tsuen Yeuk (林村約), Hop Wo Yeuk (翕和約), Jap Wo Yeuk (集和約), Ting Kok Yeuk (汀角約), Cheung Shue Yeuk (樟樹灘約), and Fanling Yeuk (粉嶺約). <em>Tong lau</em> (唐樓) refers to traditional Hong Kong composite shophouse tenements with ground-floor shops and residential upper floors.</div>
+          <div class="ref-item"><sup>3</sup> According to Antiquities and Monuments Office (AMO) records, Tai Po Man Mo Temple began construction in 1891 (17th year of the Guangxu reign) and opened in 1892 (18th year of Guangxu) to mark the founding of Tai Wo Market. It served as the <em>Tai Po Tsat Yeuk Heung Kung Sho</em> (大埔七約鄉公所, rural council office) until a new council building opened in 1954, and in 1984 became the New Territories' first declared statutory monument (followed by major restoration in 1985).</div>
+          <div class="ref-item"><sup>4</sup> Following the 1898 Convention for the Extension of Hong Kong Territory, villagers burned British flag-raising matsheds on Wan Tau Kok Hill on April 3, 1899; amid the Six-Day War (April 14–19, 1899), Governor Sir Henry Arthur Blake hoisted the Union Flag a day early on April 16. The station ceased district police operations in 1987 (serving other police roles until 2006), reopened as the Green Hub in August 2015 under Batch II of the <em>Revitalising Historic Buildings Through Partnership Scheme</em>, and was declared a monument on July 16, 2021.</div>
+          <div class="ref-item"><sup>5</sup> The Kowloon-Canton Railway (British Section) opened in 1910, while the permanent Chinese-style Old Tai Po Market Railway Station building was completed in 1913. Closed after electrification in 1983, it was declared a monument in 1984 and opened as the Hong Kong Railway Museum on December 20, 1985.</div>
+        </div>
+
+        <div class="ref-card">
+          <h3>References (APA 7th Edition)</h3>
+          <div class="ref-item">Chan, Y. W., &amp; Lee, V. P. Y. (2017). Postcolonial cultural governance: A study of heritage management in post-1997 Hong Kong. <em>International Journal of Heritage Studies</em>, <em>23</em>(3), 275–287. <a href="https://doi.org/10.1080/13527258.2016.1269238" target="_blank" rel="noopener">https://doi.org/10.1080/13527258.2016.1269238</a></div>
+          <div class="ref-item">Day, G. (2006). <em>Community and everyday life</em>. Routledge. <a href="https://doi.org/10.4324/9780203463178" target="_blank" rel="noopener">https://doi.org/10.4324/9780203463178</a></div>
+          <div class="ref-item">Green Hub, Centre for Architectural Heritage Research (The Chinese University of Hong Kong), &amp; Faculty of Education (The Chinese University of Hong Kong) [綠匯學苑、香港中文大學建築文化遺產研究中心、香港中文大學教育學院]. (2016). <em>Tai Po Heritage Trail teaching kit</em> [大埔文物徑教材套]. <a href="https://www.familygo.com.hk/images/game/file/gid_14_TaiPoHeritageTeachingKit2016_web.pdf" target="_blank" rel="noopener">https://www.familygo.com.hk/images/game/file/gid_14_TaiPoHeritageTeachingKit2016_web.pdf</a></div>
+          <div class="ref-item">Puk, W. K. [卜永堅]. (2000). Rent resistance and deity welcoming: The relationship between Lam Tsuen and the Tang Clan of Lung Yeuk Tau during the Qing Dynasty as seen from the 1999 Tai Ping Ching Chiu [抗租與迎神：從己卯年 (1999) 香港大埔林村鄉十年一度太平清醮看清代林村與龍躍頭鄧氏之關係]. <em>South China Research Resource Station Newsletter</em> [華南研究資料中心通訊], (18), 1–7. <a href="https://schina-publication.hkust.edu.hk/sites/default/files/pubs/news-018.01.pdf" target="_blank" rel="noopener">https://schina-publication.hkust.edu.hk/sites/default/files/pubs/news-018.01.pdf</a></div>
+          <div class="ref-item">Siu, K. K. [蕭國健] (Ed.). (2007). <em>Gazetteer of Tai Po customs and heritage</em> [大埔風物志] (Rev. ed.). Tai Po District Council.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>CUS 6047 Arts and Culture Ecosystems · Group 7 (CUS6047_E_A1_Gp7) · Power Shifts &amp; Community Change</span>
+      <span><a href="#top">Back to Top ↑</a></span>
+    </footer>
+  </div>
+
+  <!-- Map Zoom Modal -->
+  <div class="modal-backdrop" id="mapModal" role="dialog" aria-modal="true" aria-label="Zoomed-in Tai Po Route Map">
+    <div class="modal-box">
+      <div class="modal-head">
+        <strong>Zoomed-In Route Illustration · Tai Po Market (1691–Present)</strong>
+        <button class="pill-btn" id="closeMapModal" type="button">Close ✕</button>
+      </div>
+      <div id="modalMapSlot"></div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="photoModal" role="dialog" aria-modal="true" aria-label="Enlarged field photograph">
+    <div class="modal-box" style="max-width:860px;">
+      <div class="modal-head">
+        <strong id="lightboxTitle">Field Photograph</strong>
+        <button class="pill-btn" id="closePhotoModal" type="button">Close ✕</button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <p id="lightboxCaption" style="margin:12px 4px 2px;font-size:13px;color:#49524c;"></p>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
