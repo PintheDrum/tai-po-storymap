@@ -10,15 +10,20 @@ const STOPS = [
     coords: [412, 66],
     sections: [
       {
-        heading: "A Coastal Shrine & the 1892 Magistrate Tablet",
-        text: "Built in 1691 (the 30th year of the Kangxi reign) by the Tai Po Tau branch of the Tang Clan, this Grade 3 historic building originally stood directly on the shore of Tolo Harbour, long before modern reclamation pushed the coastline far north. The Tangs had founded Tai Po Market (Tai Po Tau Hui) nearby in 1672, nominally to fund ancestral rites, and they guarded their market privileges closely. In 1892, when rival villagers sought to open shops on the north bank, the San On County Magistrate sided with the Tangs in a formal proclamation (Tai Po Shiyu) carved onto a stone tablet inside this temple, confirming the old market as Tang tax-land and barring outside clans from building commercial premises there."
+        heading: "Worship of the Sea God",
+        text: "Tin Hau is more commonly known as Mazu, the goddness of the sea. In the past, people worshipped Tin Hau and prayed for both safe voyages and successful market trading."
       },
       {
-        heading: "Ritual Precedence & the 1970s Clearance",
-        text: "Lineage authority in late-imperial Tai Po operated as much through ritual rank as through rent. As Puk (2000) shows in his study of the regional Tai Ping Ching Chiu festivals, Tang territorial dominance was enacted through ceremonial precedence among village deities, even as tenant villages periodically organized rent resistance. Once commercial gravity shifted south of the river in the 1890s, however, Tai Po Old Market steadily declined. When 1970s urban redevelopment cleared almost every old shop and lane on the north bank to make way for high-rise housing estates, Tin Hau Temple remained as the lone historic structure on Ting Kok Road. Local associations still organize an annual Tin Hau Festival parade here on the Sunday before the goddess's birthday (23rd day of the third lunar month), keeping community ritual alive long after the Tang market monopoly disappeared."
+        heading: "Embodiment of Power in Religion",
+        text: "This place was also known as a council center for Tai Po Market from the seventeenth to the eighteenth centuries. It was controlled by the Deng clan and was actually a symbol of the clan’s local religious power. This temple was a religious hub that brought together market merchants and people from all the surrounding villages. Tai Ping Ching Chiu and other inter-village ceremonies would invite this deity and pray for the peace of the entire community, often placing her in a more respected position than other Tin Hau deities. This kind of hierarchical relationship between the deities also reflected the authority of the Deng clan in the Tai Po Old Market at that time (Puk, 2000)."
+      },
+      {
+        heading: "Relics of the Old Market",
+        text: "Nowadays, since all the other structures were demolished during the urbanisation project in Tai Po in the 1970s, Tin Hau Temple has become the last surviving trace of the historical appearance of Tai Po Old Market that can still be seen today. Visitors may observe the temple’s architecture and historical relics, as well as offer incense for blessings. Every year, on the Sunday before the Tin Hau Festival, local organisations will organise a blessing procession together. During this time, visitors may join local residents in this annual celebration of Tai Po and share this festival with locals."
       }
+      
     ],
-    prompt: "Stand in front of the temple and look at the apartment towers closing in on all sides. Why did this shrine survive the 1970s demolition of Tai Po Old Market when the shops that once funded it did not?",
+    prompt: "Beneath the everlasting statue, embodies the vitality of the residents.",
     images: [
       { src: "images/tin-hau-1.jpg", caption: "Front facade and courtyard of Tin Hau Temple amid modern Tai Po Old Market", pos: "center 40%" },
       { src: "images/tin-hau-2.jpg", caption: "Main doorway and continuing incense traditions inside the temple", pos: "center center" }
