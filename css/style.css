@@ -676,10 +676,10 @@ sup { color: var(--brick); font-weight: 700; font-size: 72%; }
   color: var(--body);
 }
 
-/* ==================== FOOTNOTES & REFERENCES ==================== */
+/* ==================== REFERENCES ==================== */
 .academic-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 28px;
   align-items: start;
 }
@@ -687,7 +687,10 @@ sup { color: var(--brick); font-weight: 700; font-size: 72%; }
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: 16px;
-  padding: 24px 26px;
+  padding: 32px 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 .ref-card h3 {
   font-family: Georgia, serif;
